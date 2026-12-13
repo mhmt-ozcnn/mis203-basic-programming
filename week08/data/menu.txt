@@ -1,0 +1,6 @@
+C01|Americano|coffee|75.00|46
+C02|Flat White|coffee|85.00|50
+T01|Turkish Tea|tea|20.00|75
+T02|Linden Tea|tea|30.00|30
+F01|Choco-filled Donut|food|100.00|16
+F02|San Sebastian Cheesecake|food|120.00|30
